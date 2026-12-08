@@ -1,9 +1,9 @@
 {
-  "version": "0.20.0",
+  "version": "0.21.0",
   "engine": "4.7.2",
   "protocol": 0,
-  "pck_url": "https://raw.githubusercontent.com/IDellamea/JuegoLow-releases/main/pck/JuegoLow_0.20.0.pck",
-  "sha256": "f1994d5f87b6b443a4ac4ed95d1582776d118dceb05a7edfe6a52105036933a9",
+  "pck_url": "https://raw.githubusercontent.com/IDellamea/JuegoLow-releases/main/pck/JuegoLow_0.21.0.pck",
+  "sha256": "2a683eaad7e4087d178d6789cf1602bacd2cb151b638211fed79eeada0c7ca09",
   "installer_url": "https://github.com/IDellamea/JuegoLow-releases/raw/main/JuegoLow_Setup.exe",
   "server_version": "0.7.0",
   "server_pck_url": "https://raw.githubusercontent.com/IDellamea/JuegoLow-releases/main/pck/JuegoLow_0.7.0.pck",
@@ -13,6 +13,6 @@
   "android_sha256": "0f412186087c76f5c729410f26cf7ddda08ad8a4563f759a0d4f7ee9a9602af3",
   "android_apk_version": "0.8.6",
   "android_apk_hash": "d197d864d31d37987fc1100cdf88e2dcf269990b71912f157b06b7365b96032b",
-  "android_pck_url": "https://raw.githubusercontent.com/IDellamea/JuegoLow-releases/main/pck/JuegoLow_0.20.0_android.pck",
-  "android_pck_sha256": "1cb861e59ba809428f8382ffbae2aa6a8a4052da654c6b74e73e9872b9853df5"
+  "android_pck_url": "https://raw.githubusercontent.com/IDellamea/JuegoLow-releases/main/pck/JuegoLow_0.21.0_android.pck",
+  "android_pck_sha256": "9b27a522810da88906f90ac06ee2d856d3ccda512b751d6b7961664ab069ce18"
 }
